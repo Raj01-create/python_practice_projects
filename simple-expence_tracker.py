@@ -9,3 +9,4 @@ output= (rent+food+Electricity_bill)//persons
 print(output)
 
 print((rent+food+Electricity_bill),(output*persons))
+
