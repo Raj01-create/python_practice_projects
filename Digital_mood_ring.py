@@ -22,7 +22,7 @@ elif total_score >= 8:
     # Green text for a calm/chill mood
     print("\033[92m🟢 ZEN: You are feeling peaceful, focused, and steady.\033[0m")
 else:
-    # Blue text for a tired/low-energy mood
+    
     print("\033[94m🔵 RECHARGE: Your energy is low. Time for a break or a warm drink!\033[0m")
 
 print(f"Your final mood score was: {total_score}/15")
